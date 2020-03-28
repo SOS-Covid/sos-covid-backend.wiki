@@ -1,0 +1,72 @@
+Campos para cada entidade
+ESTABELECIMENTO
+•	Razão social
+•	Nome fantasia
+•	CNPJ
+•	e-mail 
+•	telefone 
+•	Endereço (rua, avenida, etc..)
+•	Número
+•	complemento
+•	cep
+•	cidade
+•	bairro
+•	Nome do responsável
+•	CPF
+•	Celular
+•	Valor da cesta básica
+•	Dados bancários: banco, agência, conta, tipo conta(corrente/poupança), CPF/CNPJ, nome (pode ter mais de uma conta por estabelecimento)
+•	Data do cadastro
+•	Status: ativo ou inativo (somente os ativos recebem doações)
+
+ENTIDADE
+•	Nome
+•	EMAIL
+•	TELEFONE
+•	Nome do responsável
+•	CPF do responsável
+•	TELEFONE do responsável
+•	endereço (rua, número, complemente, cep, cidade, bairro, região(zona sul, zona norte)
+•	site
+•	Instagram
+•	Facebook
+•	Quantidade de cestas básicas por semana (meta desejada)
+•	Quem ajuda
+•	Qual região da cidade atua
+•	Data do cadastro
+•	Status: Ativo ou não (só recebe doações se ativo)
+
+DOADOR
+•	Nome
+•	EMAIL
+•	TELEFONE
+•	endereço (rua, número, complemente, cep, cidade, bairro, região(zona sul, zona norte) – não obrigatório
+•	status: ativo ou inativo (só realiza doações se ativo)
+
+
+LOGIN
+•	EMAIL
+•	SENHA
+•	Data do cadastro
+•	Data último acesso
+•	status: ativo ou inativo (só realiza doações se ativo)
+
+VOUCHER
+•	DOADOR
+•	ESTABELECIMENTO
+•	ENTIDADE 
+•	PRODUTO (cesta básica)
+•	QUANTIDADE
+•	VALOR
+•	DATA DA DOAÇÃO
+•	DATA DO ACEITE DO ESTABELECIMENTO
+•	DATA DA REJEIÇÃO DO ESTABELECIMENTO
+•	DATA DO RECEBIMENTO PELA ENTIDADE
+•	STATUS: 
+•	* DOADO (doador enviou transferência)
+•	* ACEITO (estabelecimento aceitou transferência)
+•	* REJEITADO (estabelecimento rejeitou transferência)
+•	* RECEBIDO (entidade recebeu a doação)
+•	* NÃO RECEBIDO (entidade não recebeu doação)
+•	MOTIVO (preencher nos casos de REJEITADO e NÃO RECEBIDO)
+
